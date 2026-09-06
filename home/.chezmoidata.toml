@@ -1,5 +1,6 @@
 bash = true
 bitwarden = false
+claude = false
 deno = false
 firefox = false
 nvm = false

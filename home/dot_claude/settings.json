@@ -1,0 +1,46 @@
+{
+  "theme": "dark",
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "failIfUnavailable": true,
+    "filesystem": {
+      "denyRead": ["/"],
+      "allowRead": [
+	"/bin",
+	"/boot",
+	"/dev",
+	"/etc",
+        "/lib",
+	"/lib64",
+        "/proc",
+	"/run",
+	"/sbin",
+        "/sys",
+	"/tmp",
+	"/usr",
+	"~/.claude",
+	"~/.gitconfig",
+	"~/.rbenv"
+      ],
+      "allowWrite": [
+	"/tmp"
+      ]
+    }
+  },
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Edit(/**/*)",
+      "Write(/**/*)",
+      "WebFetch",
+      "WebSearch"
+    ],
+    "deny": [
+      "Edit(**/.claude/settings.json)",
+      "Edit(**/.claude/settings.local.json)",
+      "Write(**/.claude/settings.json)",
+      "Write(**/.claude/settings.local.json)"
+    ]
+  }
+}

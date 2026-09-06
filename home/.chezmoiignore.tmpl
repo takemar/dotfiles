@@ -22,6 +22,9 @@ Library
 .bash_profile
 .bashrc
 {{ end }}
+{{ if not .claude }}
+.claude
+{{ end }}
 {{ if not .ssh }}
 .ssh
 {{ end }}
